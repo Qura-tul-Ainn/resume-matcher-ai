@@ -1,0 +1,12 @@
+﻿weights:
+  mandatory_skill_coverage: 0.55
+  preferred_skill_coverage: 0.20
+  text_similarity_cosine: 0.15
+  experience_alignment: 0.10
+
+guardrails:
+  mandatory_coverage_threshold: 0.50
+  maximum_score_below_threshold: 55.0
+
+scoring:
+  maximum_score: 100.0
