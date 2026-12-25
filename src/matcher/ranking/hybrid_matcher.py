@@ -83,6 +83,8 @@ def hybrid_match(
     candidate,
     job,
     config_path=None,
+    *,
+    config=None,
 ):
     """
     Rank one candidate against one job.
@@ -94,7 +96,8 @@ def hybrid_match(
         mandatory_skills, preferred_skills,
         description, required_experience_years
     """
-    config = _load_config(config_path)
+    if config is None:
+        config = _load_config(config_path)
     weights = config["weights"]
     guardrails = config["guardrails"]
     maximum = config["scoring"]["maximum_score"]
